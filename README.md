@@ -1,4 +1,7 @@
 # ImpactX – Meteor Madness: Planetary Defense Command
+
+**Live demo:** https://the-quaser-effect.onrender.com (free Render plan, so the first load can take about a minute)
+
  
 A Flask-based web app that turns near‑Earth object (NEO) data and basic impact physics into a civilian‑friendly **planetary defense dashboard**. It shows upcoming asteroids, lets you **simulate impact scenarios**, renders a **Folium map** of blast effects, provides **AI explanations** via Gemini, and includes **preparedness/mitigation modules**.
 
