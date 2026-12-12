@@ -34,29 +34,29 @@ app.secret_key = os.getenv("FLASK_SECRET_KEY", "dev-secret-aione")
 # --------------------------------------------
 
 # NASA
-NASA_API_KEY = os.getenv("NASA_API_KEY", "kyEL8vr6ELgMBpO0tvqWU4pUJQY6vq3VNzdcoqDv")
+NASA_API_KEY = os.getenv("NASA_API_KEY", "DEMO_KEY")
 NEO_API_URL = "https://api.nasa.gov/neo/rest/v1/feed"
 
 # Gemini (Google) - rotation
 GEMINI_API_KEYS: List[str] = [
-    os.getenv("GEMINI_API_KEY_1", "AIzaSyBK_HgT50xaDwG22mhIXj56Nu1FLtRUn1k"),
-    os.getenv("GEMINI_API_KEY_2", "AIzaSyD4WPqh0BNOGmwy9TCinChk7fffWWl5nsU"),
-    os.getenv("GEMINI_API_KEY_3", "AIzaSyCix_QOd0xyagkQx81K4-mG7wgOdxm9adQ"),
-    os.getenv("GEMINI_API_KEY_4", "AIzaSyBPusVyHoEU1TT2FVCQvVbpEyWTqbezAsY"),
+    os.getenv("GEMINI_API_KEY_1", "PLACEHOLDER_GEMINI_API_KEY_1"),
+    os.getenv("GEMINI_API_KEY_2", "PLACEHOLDER_GEMINI_API_KEY_2"),
+    os.getenv("GEMINI_API_KEY_3", "PLACEHOLDER_GEMINI_API_KEY_3"),
+    os.getenv("GEMINI_API_KEY_4", "PLACEHOLDER_GEMINI_API_KEY_4"),
 ]
 DEFAULT_GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 
 # Weather (OpenWeatherMap) - rotation
 WEATHER_API_KEYS: List[str] = [
-    os.getenv("OPENWEATHER_KEY_1", "db83f392c85c123d055ccf38a08b1bbe"),
-    os.getenv("OPENWEATHER_KEY_2", "91a117fb9b77add436ed5765d40b5e03"),
+    os.getenv("OPENWEATHER_KEY_1", "PLACEHOLDER_OPENWEATHER_KEY_1"),
+    os.getenv("OPENWEATHER_KEY_2", "PLACEHOLDER_OPENWEATHER_KEY_2"),
     os.getenv("OPENWEATHER_KEY_3", "PLACEHOLDER_OPENWEATHER_KEY_3"),
     os.getenv("OPENWEATHER_KEY_4", "PLACEHOLDER_OPENWEATHER_KEY_4"),
 ]
 WEATHER_API_URL = "http://api.openweathermap.org/data/2.5/weather"
 
 # Google Maps Elevation (fallback)
-GOOGLE_MAPS_API_KEY = os.getenv("GOOGLE_MAPS_API_KEY", "AIzaSyDiEFsjjAl_9_-b8v90Cm-dmZbSJsmv42I")
+GOOGLE_MAPS_API_KEY = os.getenv("GOOGLE_MAPS_API_KEY", "YOUR_GOOGLE_MAPS_API_KEY")
 GOOGLE_ELEVATION_API_URL = "https://maps.googleapis.com/maps/api/elevation/json"
 
 # Nominatim (OpenStreetMap) for reverse geocoding (rate-limited; be gentle)
